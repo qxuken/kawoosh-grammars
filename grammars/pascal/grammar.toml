@@ -4,5 +4,5 @@ comment_block = ["{", "}"]
 
 [source]
 repo = "https://github.com/Isopod/tree-sitter-pascal"
-rev = "042119eca2e18a60e56317fb06ee3ba5c32cb447"
+rev = "576a5c2d1817ae4737e7159e72052eba9f0c6d82"
 license = "MIT"

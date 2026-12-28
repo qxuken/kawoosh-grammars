@@ -4,5 +4,5 @@ comment = "#"
 
 [source]
 repo = "https://github.com/pnx/tree-sitter-dotenv"
-rev = "a16f203ba05f8efedc780690cac217c095946c06"
+rev = "a8c8c604a4a63f670199bd55c09cebb4b3f5a9b3"
 license = "MIT"

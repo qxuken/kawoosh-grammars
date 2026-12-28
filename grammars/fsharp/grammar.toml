@@ -4,6 +4,6 @@ comment_block = ["(*", "*)"]
 
 [source]
 repo = "https://github.com/ionide/tree-sitter-fsharp"
-rev = "0d3ccbb0573e29364cf91f7e68ed1fb2ae8a2b6f"
+rev = "2e040feeae1044d9b763b592d83f829de5b4ec82"
 path = "fsharp"
 license = "MIT"

@@ -5,5 +5,5 @@ comment = "%"
 
 [source]
 repo = "https://github.com/WhatsApp/tree-sitter-erlang"
-rev = "6ba4c762eb3065495e3db85697ffeecdf364ce35"
+rev = "4719fbf419c55d2487899c4f44e50b61a1b3989d"
 license = "Apache-2.0"

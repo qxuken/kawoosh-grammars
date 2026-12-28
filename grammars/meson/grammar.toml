@@ -3,5 +3,5 @@ comment = "#"
 
 [source]
 repo = "https://github.com/Decodetalkers/tree-sitter-meson"
-rev = "aa8d472034956f94f51f2ef2cbfec4cc07efbfde"
+rev = "6142ade1993c5ba4f4eaea28a58d08056177063c"
 license = "MIT"

@@ -3,6 +3,6 @@ comment_block = ["<!--", "-->"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-xml"
-rev = "5000ae8f22d11fbe93939b05c1e37cf21117162d"
+rev = "0a94fbd4bb2c82c1526730c650c4404c112dcbd4"
 path = "xml"
 license = "MIT"

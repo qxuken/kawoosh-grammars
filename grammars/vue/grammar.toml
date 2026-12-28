@@ -9,5 +9,5 @@ comment_block = ["<!--", "-->"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-vue"
-rev = "ce8011a414fdf8091f4e4071752efc376f4afb08"
+rev = "1030f3e6c50ea83eabb2cf53cc80f14eb21d3928"
 license = "MIT"

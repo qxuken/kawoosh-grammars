@@ -2,6 +2,6 @@ extensions = ["csv"]
 
 [source]
 repo = "https://github.com/amaanq/tree-sitter-csv"
-rev = "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181"
+rev = "8a3fa76c436c7774b65318ab3471678637169398"
 path = "csv"
 license = "MIT"

@@ -6,5 +6,5 @@ comment_block = ["<#", "#>"]
 
 [source]
 repo = "https://github.com/airbus-cert/tree-sitter-powershell"
-rev = "e7bd348c49fdfd5c853a146a670965ba516a6239"
+rev = "65ea6919e816a7ac142acec7ee72757f89db8439"
 license = "MIT"

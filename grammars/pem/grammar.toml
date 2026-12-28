@@ -2,5 +2,5 @@ extensions = ["pem"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-pem"
-rev = "e525b177a229b1154fd81bc0691f943028d9e685"
+rev = "e4687f12f35fc12d3425d673066646ec6cb86c1d"
 license = "MIT"

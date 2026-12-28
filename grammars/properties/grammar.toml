@@ -3,5 +3,5 @@ comment = "#"
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-properties"
-rev = "6310671b24d4e04b803577b1c675d765cbd5773b"
+rev = "45fab0a459a43917d933234c754d4a95749f3038"
 license = "MIT"

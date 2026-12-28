@@ -3,5 +3,5 @@ comment = "!"
 
 [source]
 repo = "https://github.com/stadelmanma/tree-sitter-fortran"
-rev = "7edacd2b21aa80057d9725384a1304a1c758e0f8"
+rev = "d05165a6f0bd044ba1f89865927a752dd5168e66"
 license = "MIT"

@@ -4,5 +4,6 @@ comment = "#"
 
 [source]
 repo = "https://github.com/tree-sitter-perl/tree-sitter-perl"
-rev = "aa5600c8df1eb9ed111db72e20c741dd73ec336a"
+# The release branch includes the generated parser.
+rev = "20ba11842e73d4187f606aa832372a3bc125fbab"
 license = "MIT"

@@ -4,7 +4,7 @@ comment_block = ["/*", "*/"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-ron"
-rev = "78938553b93075e638035f624973083451b29055"
+rev = "75f74fafdf186a8ca17e3cfd8775c95303198330"
 license = "Apache-2.0"
 
 [queries]

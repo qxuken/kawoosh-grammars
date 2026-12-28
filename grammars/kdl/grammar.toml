@@ -4,5 +4,5 @@ comment_block = ["/*", "*/"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-kdl"
-rev = "e8ff98a113e175b84b92ec2096820517c1e10a66"
+rev = "2ed0a49fb33daa1348179ef11db72e9928ab1e70"
 license = "MIT"

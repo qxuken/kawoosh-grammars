@@ -4,5 +4,5 @@ comment_block = ["--[[", "]]"]
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-luau"
-rev = "a8914d6c1fc5131f8e1c13f769fa704c9f5eb02f"
+rev = "f99399d844bc3c91cdb850d0a103d52d55eab861"
 license = "MIT"

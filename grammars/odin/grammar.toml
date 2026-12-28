@@ -6,5 +6,5 @@ indent_size = 4
 
 [source]
 repo = "https://github.com/tree-sitter-grammars/tree-sitter-odin"
-rev = "d2ca8efb4487e156a60d5bd6db2598b872629403"
+rev = "b926ffcdf692a05da3859a50113f6bc944d0173e"
 license = "MIT"

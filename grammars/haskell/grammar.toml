@@ -5,5 +5,5 @@ comment_block = ["{-", "-}"]
 
 [source]
 repo = "https://github.com/tree-sitter/tree-sitter-haskell"
-rev = "0975ef72fc3c47b530309ca93937d7d143523628"
+rev = "97288e585b0bd44199720280d067fa35bacd81ff"
 license = "MIT"
